@@ -42,23 +42,26 @@ export function Footer() {
                             </p>
                         </motion.div>
 
-                        <nav className="grid grid-cols-3 gap-8 font-lato sm:flex sm:gap-10">
+                        <nav className="grid grid-cols-[repeat(auto-fit,minmax(90px,1fr))] gap-6 font-lato sm:flex sm:gap-10">
                             <motion.div variants={itemVariant} className="flex flex-col gap-2 text-sm">
                                 <p className="text-xs uppercase tracking-wide text-accent/40">Product</p>
-                                <Link href="/" className="text-background/80 transition hover:text-accent/70">Features</Link>
+                                <Link href="#how-it-works" className="text-background/80 transition hover:text-accent/70">How it works</Link>
+                                <Link href="/signup" className="text-background/80 transition hover:text-accent/70">Get started</Link>
+                                <Link href="/login" className="text-background/80 transition hover:text-accent/70">Log in</Link>
+                                {/* <Link href="/" className="text-background/80 transition hover:text-accent/70">Features</Link>
                                 <Link href="/" className="text-background/80 transition hover:text-accent/70">Pricing</Link>
-                                <Link href="/" className="text-background/80 transition hover:text-accent/70">Integrations</Link>
+                                <Link href="/" className="text-background/80 transition hover:text-accent/70">Integrations</Link> */}
                             </motion.div>
                             <motion.div variants={itemVariant} className="flex flex-col gap-2 text-sm">
                                 <p className="text-xs uppercase tracking-wide text-accent/40">Company</p>
-                                <Link href="/" className="text-background/80 transition hover:text-accent/70">About</Link>
-                                <Link href="/" className="text-background/80 transition hover:text-accent/70">Blog</Link>
-                                <Link href="/" className="text-background/80 transition hover:text-accent/70">Contact</Link>
+                                {/* <Link href="/" className="text-background/80 transition hover:text-accent/70">About</Link>
+                                <Link href="/" className="text-background/80 transition hover:text-accent/70">Blog</Link> */}
+                                <Link href="#contact" className="text-background/80 transition hover:text-accent/70">Contact</Link>
                             </motion.div>
                             <motion.div variants={itemVariant} className="flex flex-col gap-2 text-sm sm:col-span-1">
                                 <p className="text-xs uppercase tracking-wide text-accent/40">Legal</p>
-                                <Link href="/" className="text-background/80 transition hover:text-accent/70">Privacy</Link>
-                                <Link href="/" className="text-background/80 transition hover:text-accent/70">Terms</Link>
+                                <Link href="/privacy" className="text-background/80 transition hover:text-accent/70">Privacy</Link>
+                                <Link href="/terms" className="text-background/80 transition hover:text-accent/70">Terms</Link>
                             </motion.div>
                         </nav>
                     </motion.div>

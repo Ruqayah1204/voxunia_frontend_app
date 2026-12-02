@@ -53,7 +53,7 @@ const cardVariant: Variants = {
 
 export const HowItWorks = () => {
     return (
-        <section className="bg-white">
+        <section id="how-it-works" className="bg-white">
             <div className="mx-auto max-w-7xl px-4 pt-16 sm:px-6 sm:pt-24 sm:pb-28 pb-24">
                 <div className="mb-10 text-center mx-auto max-w-2xl">
                     <motion.h2

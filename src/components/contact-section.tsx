@@ -37,8 +37,10 @@ export const ContactSection = () => {
                         transition={{ delay: 0.1 }}
                         className="mt-2 text-lg text-muted-foreground sm:text-xl"
                     >
-                        Join thousands of organizers who use Voxunia to make
-                        their events more interactive and memorable.
+                        Give every voice in the room a chance to be heard with Voxunia.
+                        Set up your first session today in minutes.
+                        {/* Join thousands of organizers who use Voxunia to make
+                        their events more interactive and memorable. */}
                     </motion.p>
                     <motion.div
                         variants={buttonVariant}
