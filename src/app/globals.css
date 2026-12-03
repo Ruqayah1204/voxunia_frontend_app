@@ -56,7 +56,7 @@
 }
 
 :root {
-  --background: #fdf9f0
+  --background: oklch(98.274% 0.01251 86.797);
   --foreground: oklch(0.24 0.03 255);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.24 0.03 255);
