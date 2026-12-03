@@ -34,7 +34,7 @@ export default function DocumentView({doc}: {doc: LegalDocument}) {
                 summary={doc.summary}
                 icon={<Shield className="mx-auto h-8 w-8 text-primary" />}
             />
-            <div className="mx-auto max-w-6xl grid gap-10 lg:grid-cols-[220px_1fr] px-4 py-12">
+            <div className="mx-auto max-w-6xl grid gap-10 lg:grid-cols-[240px_1fr] px-4 py-12">
                 <div className="lg:sticky lg:top-24 lg:self-start bg-white border rounded-xl shadow-md p-6">
                 <h3 className="mb-3 text-sm font-semibold">On this page</h3>
                 <nav aria-label="On this page" className="">

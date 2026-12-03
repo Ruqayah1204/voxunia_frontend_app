@@ -5,7 +5,7 @@ import { Baby, BadgeCheck, Database, FileClock, FilePen, FileText, Globe, Mail, 
 export const privacyPolicy: LegalDocument = {
     title: "Privacy Policy",
     summary: `We collect only what ${LEGAL.product} needs to work. We don't sell your data or use it for ads. You can ask us to see, fix or delete your data at any time.`,
-    lastUpdated: `${LEGAL.lastUpdated}`,
+    lastUpdated: LEGAL.lastUpdated,
     sections: [
         {
             id: "who-we-are",
