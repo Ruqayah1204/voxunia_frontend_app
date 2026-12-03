@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/react";
 import { Bricolage_Grotesque, Lato } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
@@ -48,6 +49,7 @@ export default function RootLayout({
           <RestoreSession/>
           <Toaster/>
           {children}
+          <Analytics/>
         </QueryProvider>
       </body>
     </html>
