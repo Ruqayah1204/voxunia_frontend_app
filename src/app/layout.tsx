@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import { QueryProvider } from "@/lib/query-provider";
 import { Toaster } from "@/components/ui/toast";
 import { RestoreSession } from "@/components/restore-session";
+import RegisterSW from "@/components/RegisterSW";
 
 
 const bricolage = Bricolage_Grotesque({
@@ -32,6 +33,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${bricolage.variable} ${lato.variable}`}>
       <body className={cn("font-lato antialiased")}>
+        <RegisterSW/>
         <QueryProvider>
           <RestoreSession/>
           <Toaster/>
