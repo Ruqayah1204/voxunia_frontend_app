@@ -21,7 +21,7 @@ const lato = Lato({
 
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://voxunia-app.vercel.app" ),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://voxunia.vercel.app" ),
   title: {
     default: "Voxunia | Live Q&A and Voting for Community Meetups",
     template: "%s | Voxunia",
@@ -30,6 +30,9 @@ export const metadata: Metadata = {
   openGraph: { title: "Voxunia", description:"Live Q&A and voting for community meetups", siteName: "Voxunia", type: "website" },
   twitter: { card: "summary_large_image" },
   icons: { apple: "/icons/apple-touch-icon.png" },
+  verification: {
+    google: "d4iFOttWGzhrdagadpfJuOzkeqdim20y49SZVF5Gb5g",
+  }
 };
 
 export default function RootLayout({
