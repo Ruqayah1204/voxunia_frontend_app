@@ -3,8 +3,12 @@
 import { Header } from "@/components/header";
 import DocumentView from "@/components/privacy-component/legal-view";
 import { privacyPolicy } from "@/content/privacy";
+import { Metadata } from "next";
 
-
+export const metadata: Metadata = {
+    title: "Privacy Policy",
+    description: "How Voxunia collects, uses and protect your personal information. Read our privacy policy to learn more.",
+}
 
 
 export default function Privacy(){
