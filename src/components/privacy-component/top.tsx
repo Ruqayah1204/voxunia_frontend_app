@@ -1,16 +1,13 @@
 "use client"
 
 import { motion } from "framer-motion";
-import { LucideIcon } from "lucide-react";
-import React from "react";
-
 
 
 type TopProps = {
     title: string;
     summary: string;
     updated: string;
-    icon: LucideIcon;
+    icon: React.ReactNode;
 }
 
 export const Top = ({ title, summary, updated, icon }: TopProps) => {
@@ -23,7 +20,7 @@ export const Top = ({ title, summary, updated, icon }: TopProps) => {
                     transition={{duration: 0.4}}
                     className="w-12 h-12 rounded-full bg-accent flex items-center justify-center"
                 >
-                    {React.createElement(icon, { className: "mx-auto h-8 w-8 text-primary" })}
+                    {icon}
                 </motion.div>
                 <motion.h1 
                     initial={{opacity: 0, y:-20}}

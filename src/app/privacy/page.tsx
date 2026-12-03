@@ -1,5 +1,3 @@
-"use client"
-
 import { Header } from "@/components/header";
 import DocumentView from "@/components/privacy-component/legal-view";
 import { privacyPolicy } from "@/content/privacy";

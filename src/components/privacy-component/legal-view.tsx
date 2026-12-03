@@ -17,7 +17,7 @@ function Block({block}: {block: LegalBlock}) {
             );
         case "note":
             return (
-                <div className="rounded-lg border-amber-200 bg-amber-50 p-4 text-sm text-muted-foreground">
+                <div className="rounded-lg border border-accent bg-accent/30 p-4 text-sm text-muted-foreground">
                     {block.text}
                 </div>
             )
@@ -32,7 +32,7 @@ export default function DocumentView({doc}: {doc: LegalDocument}) {
                 title={doc.title}
                 updated={doc.lastUpdated}
                 summary={doc.summary}
-                icon={Shield}
+                icon={<Shield className="mx-auto h-8 w-8 text-primary" />}
             />
             <div className="mx-auto max-w-6xl grid gap-10 lg:grid-cols-[220px_1fr] px-4 py-12">
                 <div className="lg:sticky lg:top-24 lg:self-start bg-white border rounded-xl shadow-md p-6">
